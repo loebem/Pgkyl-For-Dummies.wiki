@@ -1,4 +1,4 @@
-_**### WIP**_
+###_**WIP**_
 
 Plotting .gkyl output files can be done directly in the terminal.
 
