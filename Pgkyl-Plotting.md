@@ -1,0 +1,25 @@
+Plotting is done through typing directly into your terminal. Follow directions for 
+
+First, ensure you are in the gkeyll library.
+1. `cd gkeyll`
+
+Next, activate the pgkyl framework.
+2. `conda activate pgkyl`
+
+Here, the plotting command begins. Always start a pgkyl command with `pgkyl`. Then insert the name of the simulation output file that you wish to plot. The list of files can be found by typing `ls -lhtr` into the terminal, which lists all the files by date and time. Next in the code "sentence" go the actions you wish to enact on the .gkyl output file. These actions can be stacked, but some nuances pertaining to order will be explained shortly.
+
+The most basic and critical plotting commands are `interpolate` (often shortened to `interp`) and `plot` (shortened to `pl`). Gkeyll uses a discontinuous Galerkin (DG) scheme to quantitatively solve plasma physics problems by solving for numerous modal coefficients. Each mode order contains different groups of information: 
+
+c0 = lowest order / average-like mode
+c1 = first higher-order / slope-like mode
+c2 = next higher-order / curvature-like mode
+
+and so on. For a 1x1v case (1-dimension in physical space, 1-dimension in velocity space) using the Vlasov-Poisson solver, each .gkyl file has 8 modes: c0 through c7. This means that each computational cell contains 8 components, all stored separately. If you were to plot a .gkyl file without first interpolating the modes, you would see numerous separate plots each labelled with their respective c0, c1, c2, etc. component number. To reintegrate these separate components, the `interp` command is used, which interpolates them into one plot. Ordering requires inserting `interp` before `plot`, because pgkyl reads plot-like commands as the final execution command, and everything after is ignored (more to be explained later).
+
+Typing directly into the terminal, interpolation and plotting can be written as:
+3. `pgkyl your_file_name.gkyl interp plot`
+
+
+Later:
+For a full list of plotting commands, type `pgkyl plot -h` directly into the terminal. A list will pop up consisting of two columns: the left column shows the pgkyl commands in the format `--command` or `-command`, while the right column briefly explains the function. These pgkyl plotting commands can be used by inserting them  
+
