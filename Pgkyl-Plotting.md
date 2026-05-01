@@ -1,4 +1,4 @@
-Plotting is done through typing directly into your terminal. Follow directions for 
+Plotting .gkyl output files can be done directly in the terminal.
 
 First, ensure you are in the gkeyll library.
 1. `cd gkeyll`
