@@ -30,5 +30,14 @@ Typing directly into the terminal, interpolation and plotting can be written as:
 Later:
 For a full list of plotting commands, type `pgkyl plot -h` directly into the terminal. A list will pop up consisting of two columns: the left column shows the pgkyl commands in the format `--command` or `-command`, while the right column briefly explains the function. These pgkyl plotting commands can be used by inserting them  
 
+Evaluating:
+
+`pgkyl __.gkyl __.gkyl ev 'f[0] f[1] +' interp pl` with the sign changing within the quotes for different functions.
+
 Add `ev 'f grad -1 *'` after `interp` but before `pl` to turn -field.gkyl from potential to field strength (V/m).
+
+
+Selecting sections:
+
+`pgkyl __.gkyl select --z0 0.009 interp pl --zmax 3.5`
 
