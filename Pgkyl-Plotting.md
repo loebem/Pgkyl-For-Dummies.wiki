@@ -26,6 +26,8 @@ Typing directly into the terminal, interpolation and plotting can be written as:
 
 3. Type `pgkyl your_file_name.gkyl interp plot`
 
+Adding `-m` to the end after `plot` acts as a modifier to the `plot` command and plots multiple files onto the same plot.
+
 
 Later:
 For a full list of plotting commands, type `pgkyl plot -h` directly into the terminal. A list will pop up consisting of two columns: the left column shows the pgkyl commands in the format `--command` or `-command`, while the right column briefly explains the function. These pgkyl plotting commands can be used by inserting them  
