@@ -41,3 +41,10 @@ Selecting sections:
 
 `pgkyl __.gkyl select --z0 0.009 interp pl --zmax 3.5` selects the slice on z0 right at 0.009 (on x-axis). `--zmax` limits the ...colorbar?
 
+These commands can be stacked with max, min, select on all axes (z, y, z).
+
+
+Animation:
+
+`pgkyl __{1..n}.gkyl interp anim` where n is end frame of animation. This syntax allows for animation beyond integer 9.  
+
