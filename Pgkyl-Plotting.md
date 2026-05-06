@@ -1,4 +1,4 @@
-### _**WIP**_
+# _**WIP**_
 
 Plotting .gkyl output files can be done directly in the terminal.
 
@@ -29,10 +29,10 @@ Typing directly into the terminal, interpolation and plotting can be written as:
 Adding `-m` to the end after `plot` acts as a modifier to the `plot` command and plots multiple files onto the same plot.
 
 
-Later:
+## More `plot` Modifiers:
 For a full list of plotting commands, type `pgkyl plot -h` directly into the terminal. A list will pop up consisting of two columns: the left column shows the pgkyl commands in the format `--command` or `-command`, while the right column briefly explains the function. These pgkyl plotting commands can be used by inserting them  
 
-# Evaluating:
+## Evaluating:
 
 `pgkyl __.gkyl __.gkyl ev 'f[0] f[1] +' interp pl` with the sign changing within the quotes for different functions.
 
@@ -41,14 +41,14 @@ Add `ev 'f grad -1 *'` after `interp` but before `pl` to turn -field.gkyl from p
 `pgkyl  __1.gkyl  __2.gkyl  ev 'f[0] f[1] +' interp  plot  write  -m  gkyl  -f  sum.gkyl` writes a new file for the evaluated files. This may be a deprecated format.
  
 
-Selecting sections:
+## Selecting sections:
 
 `pgkyl __.gkyl select --z0 0.009 interp pl --zmax 3.5` selects the slice on z0 right at 0.009 (on x-axis). `--zmax` limits the ...colorbar?
 
 These commands can be stacked with max, min, select on all axes (z, y, z).
 
 
-Animation:
+## Animation:
 
 `pgkyl __{1..n}.gkyl interp anim` where n is end frame of animation. This syntax allows for animation beyond integer 9.  
 
