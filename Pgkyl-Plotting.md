@@ -32,7 +32,7 @@ Adding `-m` to the end after `plot` acts as a modifier to the `plot` command and
 Later:
 For a full list of plotting commands, type `pgkyl plot -h` directly into the terminal. A list will pop up consisting of two columns: the left column shows the pgkyl commands in the format `--command` or `-command`, while the right column briefly explains the function. These pgkyl plotting commands can be used by inserting them  
 
-Evaluating:
+# Evaluating:
 
 `pgkyl __.gkyl __.gkyl ev 'f[0] f[1] +' interp pl` with the sign changing within the quotes for different functions.
 
