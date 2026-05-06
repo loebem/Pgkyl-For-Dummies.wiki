@@ -39,5 +39,5 @@ Add `ev 'f grad -1 *'` after `interp` but before `pl` to turn -field.gkyl from p
 
 Selecting sections:
 
-`pgkyl __.gkyl select --z0 0.009 interp pl --zmax 3.5`
+`pgkyl __.gkyl select --z0 0.009 interp pl --zmax 3.5` selects the slice on z0 right at 0.009 (on x-axis). `--zmax` limits the ...colorbar?
 
