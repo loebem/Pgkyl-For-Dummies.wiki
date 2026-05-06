@@ -38,6 +38,8 @@ Evaluating:
 
 Add `ev 'f grad -1 *'` after `interp` but before `pl` to turn -field.gkyl from potential to field strength (V/m).
 
+`pgkyl  __1.gkyl  __2.gkyl  ev 'f[0] f[1] +' interp  plot  write  -m  gkyl  -f  sum.gkyl` writes a new file for the evaluated files. This may be a deprecated format.
+ 
 
 Selecting sections:
 
