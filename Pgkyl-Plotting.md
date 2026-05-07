@@ -30,7 +30,9 @@ Adding `-m` to the end after `plot` acts as a modifier to the `plot` command and
 
 
 ## More `plot` Modifiers:
-For a full list of plotting commands, type `pgkyl plot -h` directly into the terminal. A list will pop up consisting of two columns: the left column shows the pgkyl commands in the format `--command` or `-command`, while the right column briefly explains the function. These pgkyl plotting commands can be used by inserting them  
+For a full list of plotting commands, type `pgkyl plot -h` directly into the terminal. A list will pop up consisting of two columns: the left column shows the pgkyl commands in the format `--command` or `-command`, while the right column briefly explains the function. These pgkyl plotting commands can be used by inserting them after `plot`.
+
+e.g. `pgkyl __.gkyl interp pl -m`
 
 ## Evaluating:
 
