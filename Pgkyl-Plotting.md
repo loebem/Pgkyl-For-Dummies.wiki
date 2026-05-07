@@ -34,6 +34,8 @@ For a full list of plotting commands, type `pgkyl plot -h` directly into the ter
 
 e.g. `pgkyl __.gkyl interp pl -m`
 
+I believe `-f0` sets both multiple plotted distributions to the same colorbar.
+
 ## Evaluating:
 
 `pgkyl __.gkyl __.gkyl ev 'f[0] f[1] +' interp pl` with the sign changing within the quotes for different functions.
