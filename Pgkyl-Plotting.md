@@ -12,7 +12,7 @@ Next, activate the pgkyl framework.
 
 
 ***
-
+## Selecting a File
 
 Here, the plotting command begins. Always start a pgkyl command with `pgkyl`, then insert the name of the simulation output file that you wish to plot. Your files can be found by typing `ls -lhtr` into the terminal, which lists everything by date and time. These output files will be of the form `name_of_simulation-plottablevalue_frame#.gkyl`. 
 
