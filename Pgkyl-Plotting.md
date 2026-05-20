@@ -1,5 +1,7 @@
 # _**WIP**_
 
+## Initializing pgkyl
+
 Plotting .gkyl output files can be done directly in the terminal.
 
 First, ensure you are in the gkeyll library.
