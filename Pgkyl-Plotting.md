@@ -52,7 +52,7 @@ After `plot`, plotting modifiers can be added. For example, appending `-m` to th
 ***
 
 
-## More `plot` Modifiers:
+## More `plot` Modifiers
 
 For a full list of plotting commands, type `pgkyl plot -h` directly into the terminal. A list will pop up consisting of two columns: the left column shows the pgkyl commands in the format `--command` or `-command`, while the right column briefly explains the function. These pgkyl plotting commands can be used by inserting them after `plot`.
 
@@ -64,7 +64,7 @@ I believe `-f0` sets multiple plotted distributions to the same colorbar.
 ***
 
 
-## Evaluating:
+## Evaluating
 
 Evaluating allows for large-scale math to be done the the entire output file dataset. Functions include arithmetic, grads, integrals, etc. The syntax depends on how many files are being evaluated together, but `ev` (for evaluate) is always included, as well as the sign or phrase describing the function you are trying to enact.
 
@@ -82,7 +82,7 @@ Add `ev 'f grad -1 *'` after `interp` but before `pl` to turn a `-field.gkyl` ou
 ***
 
 
-## Selecting sections:
+## Selecting sections
 
 `pgkyl __.gkyl select --z0 0.009 interp pl --zmax 3.5` selects the slice on z0 right at 0.009 (on x-axis). `--zmax` limits the ...colorbar?
 
@@ -94,7 +94,7 @@ More to be added.
 ***
 
 
-## Animation:
+## Animation
 
 Animations play all the frames of a single plottable value consecutively one after another and help better visualize the evolution of your plasma. Animations look best when using more than 10 output frames.
 
