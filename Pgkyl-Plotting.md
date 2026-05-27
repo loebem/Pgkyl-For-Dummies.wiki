@@ -74,7 +74,10 @@ In the case of adding two output files, you can write:
 
 For a practical physics example:
 
+Plotting just `-field.gkyl` is potential.
+
 Add `ev 'f grad -1 *'` after `interp` but before `pl` to turn a `-field.gkyl` output file from potential to field strength (units V/m).
+
 
 `pgkyl  __1.gkyl  __2.gkyl  ev 'f[0] f[1] +' interp  plot  write  -m  gkyl  -f  sum.gkyl` writes a new file for the evaluated files. This may be a deprecated format but should still work as of Spring 2026.
  
