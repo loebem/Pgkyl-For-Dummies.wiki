@@ -16,3 +16,12 @@ Getting wall energy:
 > 7. Plug these v’s into kinetic energy in eV – flux rate with each electron contributing a kinetic energy to wall.
 > 8. Now we have flux (# hitting wall) and power (energy hitting wall).
 > 9. Average energy = power/flux in J, divide by e for eV.
+
+`pgkyl vp_THREE_species_camp_quiet20_10V_unisource-elc_em_10.gkyl`
+
+`interp`
+
+The -1 here selects the last entry along the index (in this case, along the x-axis for position). This is more precise than actually hard-coding a value in meters. 
+`select --z0 -1 --z1 32:64`
+
+`pr > elc_em_right_wall_posv.txt`
