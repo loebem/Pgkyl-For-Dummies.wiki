@@ -4,7 +4,7 @@ This is a collection of odds and ends from pgkyl commands that I have yet to ful
 ***
 
 
-## Species Energies at the Wall
+# Species Energies at the Wall
 
 Getting wall energy:
 > 1. Interpolate
@@ -17,7 +17,7 @@ Getting wall energy:
 > 8. Now we have flux (# hitting wall) and power (energy hitting wall).
 > 9. Average energy = power/flux in J, divide by e for eV.
 
-# Bash Commands to Acquire the Wall Dataset
+### Bash Commands to Acquire the Wall Dataset
 
 The following three lines of code should be all entered into the terminal together in one line, but I am breaking it up here for conceptual clarity.
 
