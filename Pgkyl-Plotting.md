@@ -101,5 +101,5 @@ More to be added.
 
 Animations play all the frames of a single plottable value consecutively one after another and help better visualize the evolution of your plasma. Animations look best when using more than 10 output frames.
 
-`pgkyl your_file-field{1..n}.gkyl interp anim` where n is end frame of the animation. This will play frames 1 to n of the field plottable value. This syntax allows for animation beyond integer 9.  
+`pgkyl your_file-field_{1..n}.gkyl interp anim` where n is end frame of the animation. This will play frames 1 to n of the field plottable value. This syntax allows for animation beyond integer 9.  
 
